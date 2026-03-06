@@ -1,0 +1,9 @@
+{
+  "$schema": "../../../../node_modules/nx/schemas/project-schema.json",
+  "name": "Console1",
+  "projectType": "application",
+  "sourceRoot": "apps/dotnet-example/ConsoleApp1/ConsoleApp1",
+  "targets": {},
+  "root": "apps/dotnet-example/ConsoleApp1/ConsoleApp1",
+  "tags": []
+}
