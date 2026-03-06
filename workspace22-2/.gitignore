@@ -42,3 +42,8 @@ Thumbs.db
 .nx/workspace-data
 
 test-output
+
+# .NET
+**/bin/
+**/obj/
+/artifacts/
